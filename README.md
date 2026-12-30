@@ -112,6 +112,63 @@ If the terminal reports an installation error, check Python and internet access 
 
 For development, use [backend/README.md](backend/README.md) and [frontend/README.md](frontend/README.md). API documentation is available at [http://127.0.0.1:8000/docs](http://127.0.0.1:8000/docs) using the active port.
 
+
+## Contributors
+
+UN-NEXUS AI was collaboratively developed by a team of three developers, combining Artificial Intelligence, Full-Stack Development, and Global Data Analytics.
+
+<table>
+  <tr>
+    <td align="center">
+      <a href="https://github.com/Laksh-Sikri">
+        <img src="https://github.com/Laksh-Sikri.png" width="100"/>
+        <br/>
+        <b>Laksh Sikri</b>
+      </a>
+      <br/>
+      <b>Co-Developer</b>
+      <br/>
+      Frontend Development
+      <br/>
+      AI Research Assistant
+      <br/>
+      India v/s World Ananlytics
+      <br/>
+      System Integration
+    </td>
+    <td align="center">
+      <a href="https://github.com/Ananya171207">
+        <img src="https://github.com/Ananya171207.png" width="100"/>
+        <br/>
+        <b>Ananya Kathpalia</b>
+      </a>
+      <br/>
+      <b>Co-Developer</b>
+      <br/>
+      UI/UX Design
+      <br/>
+      Global Situation Room
+      <br/>
+      India vs World Analytics
+      <br/>
+      System Integration
+    </td>
+    <td align="center">
+      <a href="https://github.com/vedantmaan07">
+        <img src="https://github.com/vedantmaan07.png" width="100"/>
+        <br/>
+        <b>Vedant Maan</b>
+      </a>
+      <br/>
+      <b>Co-Developer</b>
+      <br/>
+      SDG Tracker Development
+      <br/>
+      System Integration
+    </td>
+  </tr>
+</table>
+
 ## Data and attribution
 
 Sources include [World Bank Open Data](https://data.worldbank.org/), [REST Countries](https://restcountries.com/), [UN News](https://news.un.org/), [GDELT](https://www.gdeltproject.org/), [Natural Earth](https://www.naturalearthdata.com/) via world-atlas and [OpenStreetMap contributors](https://www.openstreetmap.org/copyright). See Settings and the article or research links for individual sources. See [THIRD_PARTY_NOTICES.txt](THIRD_PARTY_NOTICES.txt) for packaged frontend dependencies.
